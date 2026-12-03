@@ -1,0 +1,53 @@
+{
+    "framework": {
+        "name": "AI Ethics Principles",
+        "authority": "SDAIA",
+        "year": 2025,
+        "country": "Saudi Arabia",
+        "source_file": "references/sdaia_ai_ethics_principles.pdf"
+    },
+    "principles": [
+        {
+            "id": "P1",
+            "name": "Fairness",
+            "description": "Prevent bias, discrimination, and unfair treatment throughout the AI system lifecycle.",
+            "source_pages": "12-15"
+        },
+        {
+            "id": "P2",
+            "name": "Privacy & Security",
+            "description": "Protect personal data, maintain confidentiality, and safeguard AI systems against security threats.",
+            "source_pages": "15-18"
+        },
+        {
+            "id": "P3",
+            "name": "Humanity",
+            "description": "Respect fundamental human rights, cultural values, human dignity, and freedom of choice.",
+            "source_pages": "18-20"
+        },
+        {
+            "id": "P4",
+            "name": "Social & Environmental Benefits",
+            "description": "Promote positive social impact, environmental sustainability, and the prevention of harm.",
+            "source_pages": "20-21"
+        },
+        {
+            "id": "P5",
+            "name": "Reliability & Safety",
+            "description": "Ensure AI systems are reliable, robust, safe, and operate according to their intended purpose.",
+            "source_pages": "22-23"
+        },
+        {
+            "id": "P6",
+            "name": "Transparency & Explainability",
+            "description": "Ensure AI processes and decisions are transparent, traceable, auditable, and explainable.",
+            "source_pages": "24-25"
+        },
+        {
+            "id": "P7",
+            "name": "Accountability & Responsibility",
+            "description": "Establish clear responsibilities, governance mechanisms, human oversight, and accountability throughout the AI system lifecycle.",
+            "source_pages": "26-28"
+        }
+    ]
+}

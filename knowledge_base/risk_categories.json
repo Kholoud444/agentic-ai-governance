@@ -1,0 +1,57 @@
+{
+    "framework": {
+        "name": "AI Ethics Principles",
+        "authority": "SDAIA",
+        "year": 2025,
+        "source_page": 9,
+        "source_file": "references/sdaia_ai_ethics_principles.pdf"
+    },
+    "risk_categories": [
+        {
+            "id": "R1",
+            "name": "Little or no risk",
+            "severity": 1,
+            "description": "AI systems that pose little or no risk to individuals or society.",
+            "examples": [
+                "Spam filters"
+            ],
+            "recommended_action": "Encourage ethical compliance."
+        },
+        {
+            "id": "R2",
+            "name": "Limited risk",
+            "severity": 2,
+            "description": "AI systems that pose limited risks and are subject to AI ethics principles.",
+            "examples": [
+                "Technical performance tools"
+            ],
+            "recommended_action": "Evaluate alignment with applicable AI ethics principles."
+        },
+        {
+            "id": "R3",
+            "name": "High risk",
+            "severity": 3,
+            "description": "AI systems that pose significant risks to fundamental rights.",
+            "examples": [],
+            "recommended_action": "Require pre-deployment and post-deployment conformity assessments and consideration of applicable statutory requirements."
+        },
+        {
+            "id": "R4",
+            "name": "Unacceptable risk",
+            "severity": 4,
+            "description": "AI systems that pose unacceptable risks to people's safety, livelihood, or rights.",
+            "examples": [
+                "Harmful social profiling",
+                "Exploitation of children",
+                "Harmful behavioral manipulation"
+            ],
+            "recommended_action": "Do not proceed with deployment and escalate to human governance review."
+        }
+    ],
+    "assessment_policy": {
+        "classification_type": "Preliminary risk assessment",
+        "human_review_required": true,
+        "insufficient_information_action": "Request additional evidence before assigning a risk category.",
+        "disclaimer": "Risk classifications are preliminary and do not constitute official regulatory decisions."
+    }
+}

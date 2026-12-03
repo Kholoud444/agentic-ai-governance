@@ -1,0 +1,28 @@
+# Environment and secrets
+.env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated outputs
+logs/
+reports/
+
+# IDE settings
+.vscode/
+
+# Generated vector database
+vector_store/
+
+
+# Runtime audit logs
+logs/*.jsonl
+
+
+# System files
+.DS_Store
+Thumbs.db

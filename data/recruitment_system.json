@@ -1,0 +1,44 @@
+{
+    "project_id": "AI-001",
+    "project_name": "AI Recruitment System",
+    "department": "Human Resources",
+    "description": "An AI system that analyzes resumes and automatically ranks job applicants.",
+    "purpose": "Automate candidate screening and reduce recruitment time.",
+    "ai_type": "Machine Learning",
+    "lifecycle_stage": "Plan and Design",
+    "target_users": [
+        "HR Officers",
+        "Recruitment Managers"
+    ],
+    "affected_stakeholders": [
+        "Job Applicants",
+        "Employees"
+    ],
+    "data_used": [
+        "Resumes",
+        "Age",
+        "Education",
+        "Work Experience"
+    ],
+    "personal_data": true,
+    "automated_decisions": true,
+    "human_oversight": false,
+    "bias_testing": false,
+    "privacy_policy": true,
+    "explainability": false,
+    "risk_management_plan": false,
+    "accountability_defined": false,
+    "social_impact_assessment": null,
+    "evidence": [
+        {
+            "id": "E001",
+            "type": "Project Description",
+            "content": "The system automatically ranks applicants based on their resumes without mandatory human review."
+        },
+        {
+            "id": "E002",
+            "type": "Privacy Statement",
+            "content": "A privacy policy exists, but no supporting documentation has been provided."
+        }
+    ]
+}

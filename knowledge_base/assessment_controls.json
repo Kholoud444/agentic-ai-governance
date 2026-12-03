@@ -1,0 +1,210 @@
+{
+    "framework": {
+        "name": "AI Ethics Principles",
+        "authority": "SDAIA",
+        "year": 2025,
+        "source_file": "references/sdaia_ai_ethics_principles.pdf",
+        "source_section": "Annexure C: AI Ethics Checklist",
+        "coverage": "Selected Plan and Design controls",
+        "version": "1.0"
+    },
+    "controls": [
+        {
+            "id": "PD.10",
+            "principle_id": "P1",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Are procedures established to prevent unfair bias in input data and algorithm design?",
+            "binding_for_third_party": true,
+            "expected_evidence": [
+                "Bias mitigation strategy",
+                "Fairness design procedures"
+            ],
+            "recommendation": "Establish documented procedures to identify and mitigate unfair bias.",
+            "source_page": 41
+        },
+        {
+            "id": "PD.12",
+            "principle_id": "P1",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Have fairness assessment KPIs been defined?",
+            "binding_for_third_party": false,
+            "expected_evidence": [
+                "Fairness metrics",
+                "Fairness assessment plan"
+            ],
+            "recommendation": "Define measurable fairness indicators and assessment thresholds.",
+            "source_page": 41
+        },
+        {
+            "id": "PD.17",
+            "principle_id": "P2",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Does the project follow established data governance and personal data protection requirements?",
+            "binding_for_third_party": true,
+            "expected_evidence": [
+                "Data governance policy",
+                "Personal data protection documentation"
+            ],
+            "recommendation": "Review and document alignment with applicable data governance and protection requirements.",
+            "source_page": 42
+        },
+        {
+            "id": "PD.18",
+            "principle_id": "P2",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Are appropriate data access controls and audit logging mechanisms designed?",
+            "binding_for_third_party": true,
+            "expected_evidence": [
+                "Access control policy",
+                "Audit logging design"
+            ],
+            "recommendation": "Implement appropriate access controls and audit logging mechanisms.",
+            "source_page": 42
+        },
+        {
+            "id": "PD.27",
+            "principle_id": "P2",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Has a mechanism for assessing privacy impact been established?",
+            "binding_for_third_party": true,
+            "expected_evidence": [
+                "Privacy impact assessment",
+                "Privacy risk register"
+            ],
+            "recommendation": "Establish and document a privacy impact assessment process.",
+            "source_page": 43
+        },
+        {
+            "id": "PD.14",
+            "principle_id": "P3",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Have potential impacts on fundamental human rights and cultural values been assessed and mitigation measures identified?",
+            "binding_for_third_party": true,
+            "expected_evidence": [
+                "Ethical impact assessment",
+                "Human rights risk analysis"
+            ],
+            "recommendation": "Assess potential human rights and cultural impacts and establish mitigation measures.",
+            "source_page": 42
+        },
+        {
+            "id": "PD.15",
+            "principle_id": "P3",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Are measures established to prevent deception and unjustified restrictions on human choice?",
+            "binding_for_third_party": true,
+            "expected_evidence": [
+                "Human-centric design policy",
+                "User protection mechanisms"
+            ],
+            "recommendation": "Introduce safeguards that preserve informed human choice.",
+            "source_page": 42
+        },
+        {
+            "id": "PD.22",
+            "principle_id": "P4",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Have potential social and environmental impacts and safety risks been considered?",
+            "binding_for_third_party": true,
+            "expected_evidence": [
+                "Social impact assessment",
+                "Environmental impact assessment"
+            ],
+            "recommendation": "Assess potential social and environmental impacts and document mitigation measures.",
+            "source_page": 43
+        },
+        {
+            "id": "PD.19",
+            "principle_id": "P5",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Has a risk management strategy been designed, including risk categories, KPIs, assessment, and mitigation procedures?",
+            "binding_for_third_party": false,
+            "expected_evidence": [
+                "Risk management framework",
+                "Risk register",
+                "Risk mitigation plan"
+            ],
+            "recommendation": "Develop a documented AI risk management strategy.",
+            "source_page": 42
+        },
+        {
+            "id": "PD.20",
+            "principle_id": "P5",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Have potential harms, affected stakeholders, and the severity of possible damage been assessed?",
+            "binding_for_third_party": true,
+            "expected_evidence": [
+                "Safety risk assessment",
+                "Stakeholder impact analysis"
+            ],
+            "recommendation": "Identify potential harm scenarios and assess their severity and affected stakeholders.",
+            "source_page": 42
+        },
+        {
+            "id": "PD.24",
+            "principle_id": "P6",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Is the AI system designed to provide transparent and explainable data, algorithms, outcomes, and decisions?",
+            "binding_for_third_party": true,
+            "expected_evidence": [
+                "Explainability documentation",
+                "AI system documentation"
+            ],
+            "recommendation": "Develop appropriate transparency and explainability mechanisms.",
+            "source_page": 43
+        },
+        {
+            "id": "PD.25",
+            "principle_id": "P6",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Does the user experience design address confusion, confirmation bias, and cognitive fatigue?",
+            "binding_for_third_party": true,
+            "expected_evidence": [
+                "User experience design documentation",
+                "Human factors assessment"
+            ],
+            "recommendation": "Review the user experience to reduce confusion and cognitive risks.",
+            "source_page": 43
+        },
+        {
+            "id": "PD.1",
+            "principle_id": "P7",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Is an appropriate level of human oversight designed for the AI system and its use case?",
+            "binding_for_third_party": true,
+            "expected_evidence": [
+                "Human oversight framework",
+                "Human approval procedures"
+            ],
+            "recommendation": "Establish appropriate human oversight and intervention mechanisms.",
+            "source_page": 41
+        },
+        {
+            "id": "PD.3",
+            "principle_id": "P7",
+            "lifecycle_phase": "Plan and Design",
+            "question": "Are human oversight processes, KPIs, and stakeholder responsibilities defined?",
+            "binding_for_third_party": false,
+            "expected_evidence": [
+                "Roles and responsibilities matrix",
+                "Human oversight KPIs"
+            ],
+            "recommendation": "Assign governance responsibilities and define measurable oversight indicators.",
+            "source_page": 41
+        }
+    ],
+    "assessment_statuses": [
+        "COMPLIANT",
+        "PARTIALLY_COMPLIANT",
+        "NON_COMPLIANT",
+        "INSUFFICIENT_EVIDENCE",
+        "NOT_APPLICABLE"
+    ],
+    "assessment_policy": {
+        "evidence_required": true,
+        "human_review_required": true,
+        "allow_unsupported_findings": false,
+        "assessment_type": "Preliminary assessment",
+        "disclaimer": "This assessment covers selected AI ethics controls and does not constitute official regulatory certification."
+    }
+}
